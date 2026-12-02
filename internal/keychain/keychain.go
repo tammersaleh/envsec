@@ -172,7 +172,7 @@ func (s *store) Write(ctx context.Context, value []byte) error {
 		return err
 	}
 	// The value lands in argv for the lifetime of the security process. This is
-	// the one accepted exposure; see CLAUDE.md "Design constraints". Because a
+	// the one accepted exposure; see AGENTS.md "Design constraints". Because a
 	// wrapper around security could echo that argv, no failure here carries
 	// stderr or the runner error: only the exit code or a fixed phrase.
 	const what = "security add-generic-password"

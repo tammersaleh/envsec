@@ -77,7 +77,7 @@ waiting out the release are the documented process, not a decision point.
 
 `todo/` and `bugs/` are gitignored scratch space holding work orders, not
 artifacts. Delete the file when the work is done - don't archive it or append a
-resolution section. Findings belong in CLAUDE.md, SPEC.md, and the commit body.
+resolution section. Findings belong in AGENTS.md, SPEC.md, and the commit body.
 
 - `bugs/` - something is broken now. Verify, fix, delete.
 - `todo/` - work deferred out of the current change, usually a separate design
